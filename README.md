@@ -14,6 +14,7 @@
 | 저장소 | 내용 | 주요 결과 |
 |---|---|---|
 | [llm-release-gate](https://github.com/ckc5800/llm-release-gate) | 공개된 LLM 배포 사고를 재현해 모델·서빙 설정 교체를 막는 게이트 | 막아야 할 변경 10/10 차단, 무해한 변경 오차단 1/21 |
+| [leak-gate](https://github.com/ckc5800/leak-gate) | 실제 유출 사고 5건을 재현 케이스로 고정해 커밋 단계에서 막는 게이트 | 사전 등록 홀드아웃 5 → 24/37, 커밋 720개 재생에서 과거 유출 277개 발견 |
 | [rag-preprocess-bench](https://github.com/ckc5800/rag-preprocess-bench) | 한국어 PDF 전처리가 RAG 검색 품질에 주는 영향 벤치마크 | page-level hit@10 73.0 → 85.3%, 채택 4 · 기각 10 |
 | [rag-agent](https://github.com/ckc5800/rag-agent) | LangGraph 기반 Corrective-RAG 에이전트 | 140문항 정답률 88.6 · 89.3% (2회) |
 | [llm-bench](https://github.com/ckc5800/llm-bench) | OpenAI 호환 엔드포인트 부하 측정 CLI, 동시성 스윕으로 큐잉 병목 진단 | TTFT p50 12.4 → 0.93초 |
